@@ -45,7 +45,7 @@ export default function Hero({ student, setActiveTab }) {
             <div className="tape" />
             <img
               src="/avatar-dinh-thai-son.jpg"
-              alt="Hồ Thanh Hằng portfolio owner"
+              alt="Hoàng Thị Nhật Ánh portfolio owner"
               className="aspect-[4/5] w-full rounded-[1.25rem] object-cover object-center shadow-[inset_0_0_0_1px_rgba(255,255,255,0.55)] transition duration-700 hover:scale-[1.015]"
             />
             <div className="p-3 sm:p-5">

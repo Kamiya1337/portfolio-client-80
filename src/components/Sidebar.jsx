@@ -23,7 +23,7 @@ export default function Sidebar({ activeTab, setActiveTab, isMobileOpen, setIsMo
         <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-4 px-5 sm:px-8 xl:px-12">
           <button type="button" onClick={() => selectTab('home')} className="group min-w-0 text-left">
             <p className="font-display text-[24px] font-semibold leading-none text-cherry sm:text-[30px]">Digital Portfolio</p>
-            <p className="mt-1 truncate text-[9px] font-extrabold uppercase tracking-[0.16em] text-muted-dark">Hồ Thanh Hằng / Academic Year {student.academicYear}</p>
+            <p className="mt-1 truncate text-[9px] font-extrabold uppercase tracking-[0.16em] text-muted-dark">Hoàng Thị Nhật Ánh / Academic Year {student.academicYear}</p>
           </button>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Portfolio sections">
