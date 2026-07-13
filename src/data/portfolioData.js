@@ -2,7 +2,7 @@ import { FolderTree, Search, MessageSquare, Users, PenTool, ShieldCheck, Cpu } f
 
 export const portfolioData = {
   student: {
-    name: "Hồ Thanh Hằng",
+    name: "Hoàng Thị Nhật Ánh",
     id: "K70",
     major: "Ngôn Ngữ Anh",
     university: "Trường Đại học Ngoại Ngữ - Đại học Quốc gia Hà Nội",

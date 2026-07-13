@@ -53,7 +53,7 @@ export default function Summary() {
             <p className="mt-5 text-right font-display text-xl italic text-burgundy">— Portfolio by {student.name}, {student.academicYear}</p>
           </div>
         </aside>
-        <section className="glass-card bg-white/45 p-8 text-charcoal sm:p-12 xl:col-span-12"><p className="editorial-label">Academic Integrity</p><h2 className="mt-4 font-display text-4xl font-semibold text-charcoal">Cam kết Liêm chính Học thuật</h2><p className="mt-7 whitespace-pre-line text-base italic leading-8 text-muted-dark">{`Em, Hồ Thanh Hằng, cam kết rằng các báo cáo và nội dung trong portfolio này phản ánh đúng quá trình học tập và thực hành của bản thân. Trong quá trình làm, em có sử dụng AI như một công cụ hỗ trợ, chủ yếu để gợi ý cách trình bày, hỗ trợ sửa code và kiểm tra lại một số phần nội dung.
+        <section className="glass-card bg-white/45 p-8 text-charcoal sm:p-12 xl:col-span-12"><p className="editorial-label">Academic Integrity</p><h2 className="mt-4 font-display text-4xl font-semibold text-charcoal">Cam kết Liêm chính Học thuật</h2><p className="mt-7 whitespace-pre-line text-base italic leading-8 text-muted-dark">{`Em, Hoàng Thị Nhật Ánh, cam kết rằng các báo cáo và nội dung trong portfolio này phản ánh đúng quá trình học tập và thực hành của bản thân. Trong quá trình làm, em có sử dụng AI như một công cụ hỗ trợ, chủ yếu để gợi ý cách trình bày, hỗ trợ sửa code và kiểm tra lại một số phần nội dung.
 
 Với em, AI có thể giúp tiết kiệm thời gian và gợi ý hướng làm, nhưng không thể thay thế hoàn toàn việc tự học và tự làm bài. Em không tạo minh chứng giả, không ghi những sản phẩm không có thật và không cố tình trình bày sai quá trình thực hiện các bài tập của mình.
 
