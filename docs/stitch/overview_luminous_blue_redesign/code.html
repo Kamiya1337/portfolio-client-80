@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Overview - Digital Blue Redesign</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#40484c",
+                        "tertiary": "#934b00",
+                        "surface-bright": "#f7fafe",
+                        "on-background": "#181c1f",
+                        "inverse-surface": "#2d3134",
+                        "secondary": "#00677d",
+                        "tertiary-container": "#ffb074",
+                        "inverse-primary": "#93cfeb",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eef1f5",
+                        "surface-tint": "#24657e",
+                        "surface-container-high": "#e5e8ec",
+                        "on-primary-container": "#0a566e",
+                        "secondary-container": "#72ddfd",
+                        "primary-fixed": "#bde9ff",
+                        "primary": "#24657e",
+                        "on-secondary-container": "#006075",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e7",
+                        "on-primary-fixed-variant": "#004d64",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7fafe",
+                        "on-tertiary-fixed-variant": "#703800",
+                        "primary-container": "#8ecae6",
+                        "primary-fixed-dim": "#93cfeb",
+                        "surface-container": "#ebeef2",
+                        "surface-container-low": "#f1f4f8",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "surface-variant": "#e0e3e7",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "background": "#f7fafe",
+                        "surface-dim": "#d7dade",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004e5f",
+                        "on-surface": "#181c1f",
+                        "tertiary-fixed": "#ffdcc4",
+                        "outline": "#70787d",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c0c8cd",
+                        "on-primary-fixed": "#001f2a",
+                        "on-tertiary-container": "#7c3f00",
+                        "secondary-fixed-dim": "#69d4f4",
+                        "on-tertiary-fixed": "#301400",
+                        "secondary-fixed": "#b2ebff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-md": "48px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(33, 158, 188, 0.05);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #e0f2fe, transparent),
+                        radial-gradient(circle at bottom left, #d1edff, transparent);
+        }
+        .floating-anim {
+            animation: floating 6s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(36, 101, 126, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 bg-surface/50 backdrop-blur-3xl border-b border-white/30 shadow-sm shadow-secondary/10">
+<div class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Digital Portfolio</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Overview</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Profile</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Learning Map</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Assignments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Evidence</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Reflection</a>
+</div>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95 duration-200">
+            Contact
+        </button>
+</nav>
+<!-- Background Atmospheric Effect -->
+<div class="fixed inset-0 -z-10 hero-gradient pointer-events-none"></div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop py-stack-lg overflow-hidden">
+<div class="absolute top-1/4 -right-20 w-96 h-96 bg-primary-container/20 rounded-full blur-[120px] floating-anim"></div>
+<div class="absolute bottom-1/4 -left-20 w-80 h-80 bg-secondary-container/30 rounded-full blur-[100px] floating-anim" style="animation-delay: -2s;"></div>
+<div class="relative z-10 max-w-5xl mx-auto">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary font-label-md text-label-md mb-6 animate-fade-in">DIGITAL CATALOGUE 2024</span>
+<h1 class="font-display-lg text-display-lg text-primary text-glow leading-tight mb-8">
+                    Vietnamese Language &amp; <br/>Culture Learning Portfolio
+                </h1>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12 items-center text-left">
+<div class="glass-panel p-10 rounded-3xl">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">account_circle</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Hồ Thanh Hằng</h3>
+<p class="text-on-surface-variant font-label-md">Student ID: 22041243</p>
+</div>
+</div>
+<div class="space-y-4 border-t border-white/40 pt-6">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant/70 font-label-md">Major</span>
+<span class="text-primary font-medium">Ngôn Ngữ Anh</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant/70 font-label-md">Institution</span>
+<span class="text-primary font-medium">ULIS - VNU</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant/70 font-label-md">Current Year</span>
+<span class="text-primary font-medium">Junior (Year 3)</span>
+</div>
+</div>
+</div>
+<div class="relative group h-full">
+<div class="absolute -inset-2 bg-gradient-to-r from-primary/20 to-secondary/20 blur-xl opacity-50 group-hover:opacity-100 transition duration-1000"></div>
+<div class="relative glass-panel rounded-3xl overflow-hidden aspect-[1.75/1] h-full">
+<img alt="Atmospheric sky background with watercolor textures" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSd6TMjZjFrI1caQNVq9biVIqhC3gOxjt7q3_Bb1WwBm0cD6HQ3dSI4sIbfz80lOI9h_TgC704Di_aHUWG04qaYK3AZS8SlcmXU_taexmhJu7b9XNKJWlvl8fE_pMNZOglVuUz0HDNq4fnObvLTZA2B632eg5HfqN7Ma5gqV6Tl5Z_IHlpJW4pr0z28OFCa6qa-1kwdKk18uA9nhU6MHBbvfFKZmSIv2p7pgPpiKJ5lWm4EU5gutEwJeS1eE_vaoSZaBD4wrnK9E6Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="font-label-md uppercase tracking-widest opacity-80 mb-1">Visual Inspiration</p>
+<p class="font-headline-sm">Ethereal Perspectives</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Digital Catalyst Bento Grid -->
+<section class="px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4 text-glow">The Digital Catalyst</h2>
+<div class="h-1 w-24 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Feature Card -->
+<div class="md:col-span-8 glass-panel p-12 rounded-[2rem] flex flex-col justify-center relative overflow-hidden group">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl group-hover:bg-secondary-container/30 transition-all duration-700"></div>
+<div class="relative z-10">
+<p class="font-display-lg text-headline-lg text-primary italic font-serif leading-snug mb-8">
+                            "A bridge between heritage and technology, redefining how we engage with Vietnamese culture."
+                        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                            The <span class="text-primary font-bold">Digital Catalyst</span> represents our commitment to transforming linguistic education into an immersive digital journey. By weaving traditional Vietnamese nuances through a modern technical lens, we create a sanctuary for cultural preservation and intellectual growth.
+                        </p>
+</div>
+</div>
+<!-- Vertical Graphic Card -->
+<div class="md:col-span-4 glass-panel rounded-[2rem] overflow-hidden group min-h-[400px]">
+<img alt="Serene blue sky with artistic doodles and clouds" class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4WMQMcyV7oSzdQC1B0LWGCTYMWMno4ICvcvRymyeNcJNOnWu30Bajlx9rEsccIjJOMLwQn0cj2SfUHAw1HEk56kxJyjUSshE8ef__f7rxS8JGA5j-rYbKIvFTLAAgA9-Vkl4J9KeS-d2bM30wwN8Ruu3fZ7Jnwre1LG6ym5AClOUcu3EiPk83wIkf4p6yDVgTNJCrp-kzgvaG30M2xolsW5DOVtdaYiDS0YrjbxGOSYZK68t9LHE1DE3Q-Eh_MLCfXqAHKcWZPMdK"/>
+</div>
+<!-- Three Stat Cards -->
+<div class="md:col-span-4 glass-panel p-8 rounded-[2rem] flex flex-col items-center text-center hover:bg-white/60 transition-all">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">auto_stories</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Curated Content</h4>
+<p class="text-on-surface-variant">Deep dives into literature and linguistics from the perspective of a native scholar.</p>
+</div>
+<div class="md:col-span-4 glass-panel p-8 rounded-[2rem] flex flex-col items-center text-center hover:bg-white/60 transition-all">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">explore</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Guided Map</h4>
+<p class="text-on-surface-variant">A structured educational path through the ULIS curriculum and beyond.</p>
+</div>
+<div class="md:col-span-4 glass-panel p-8 rounded-[2rem] flex flex-col items-center text-center hover:bg-white/60 transition-all">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Critical Insight</h4>
+<p class="text-on-surface-variant">Rigorous reflections on cultural evolution and contemporary Vietnamese identity.</p>
+</div>
+</div>
+</section>
+<!-- Gallery / Work Evidence Preview -->
+<section class="bg-surface-container-low/50 py-stack-lg border-y border-white/20">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<p class="font-label-md text-primary tracking-widest uppercase mb-2">Recent Highlights</p>
+<h2 class="font-headline-lg text-headline-lg text-primary text-glow">Portfolio Evidence</h2>
+</div>
+<a class="group flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all duration-300" href="#">
+                        View All Assignments <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Assignment Card 1 -->
+<div class="glass-panel group rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500">
+<div class="h-56 bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors"></div>
+<div class="p-8 h-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/20 text-[120px] transition-transform duration-700 group-hover:scale-110">description</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Linguistics</span>
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold uppercase tracking-wider">Essay</span>
+</div>
+<h3 class="font-headline-sm text-primary mb-3">Vietnamese Dialectical Variations</h3>
+<p class="text-on-surface-variant line-clamp-2">An analysis of phonetic shifts across North and South Vietnam in modern discourse.</p>
+</div>
+</div>
+<!-- Assignment Card 2 -->
+<div class="glass-panel group rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500">
+<div class="h-56 bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors"></div>
+<div class="p-8 h-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/20 text-[120px] transition-transform duration-700 group-hover:scale-110">movie</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Culture</span>
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold uppercase tracking-wider">Project</span>
+</div>
+<h3 class="font-headline-sm text-primary mb-3">Tradition in Digital Media</h3>
+<p class="text-on-surface-variant line-clamp-2">Visual storytelling project documenting Gen-Z's reinterpretation of Áo Dài.</p>
+</div>
+</div>
+<!-- Assignment Card 3 -->
+<div class="glass-panel group rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500">
+<div class="h-56 bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors"></div>
+<div class="p-8 h-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/20 text-[120px] transition-transform duration-700 group-hover:scale-110">menu_book</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Literature</span>
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold uppercase tracking-wider">Journal</span>
+</div>
+<h3 class="font-headline-sm text-primary mb-3">The Tale of Kieu: Modern Reading</h3>
+<p class="text-on-surface-variant line-clamp-2">Reflective journal on the psychological depths of Nguyen Du's masterpiece.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing CTA / Experience -->
+<section class="py-stack-lg px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="relative max-w-5xl mx-auto glass-panel p-16 rounded-[3rem] text-center">
+<div class="absolute top-0 left-0 w-full h-full -z-10 opacity-30">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container rounded-full blur-[100px]"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary-container rounded-full blur-[100px]"></div>
+</div>
+<h2 class="font-display-lg text-headline-lg text-primary mb-8">Embark on the Journey</h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10 leading-relaxed">
+                    Explore the full map of my academic evolution, from foundational linguistic principles to advanced cultural critique. Every entry is a step toward mastery.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="px-10 py-4 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:shadow-xl hover:shadow-primary/20 transition-all hover:-translate-y-1">
+                        Explore Learning Map
+                    </button>
+<button class="px-10 py-4 glass-panel border-primary/20 text-primary rounded-full font-label-md text-label-md hover:bg-white/80 transition-all">
+                        Read My Reflection
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-stack-md px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-low/80 backdrop-blur-xl border-t border-white/20">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-sm text-headline-sm text-primary">Digital Portfolio</div>
+<p class="text-secondary font-body-md text-body-md opacity-80">© 2024 Digital Creative. All rights reserved. Portfolio available in English &amp; Tiếng Việt.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30 font-label-md text-label-md" href="#">Privacy</a>
+<a class="text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30 font-label-md text-label-md" href="#">Terms</a>
+<a class="text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30 font-label-md text-label-md" href="#">Archive</a>
+<a class="text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30 font-label-md text-label-md" href="#">Social</a>
+</div>
+</footer>
+<script>
+        // Subtle micro-interactions
+        document.addEventListener('mousemove', (e) => {
+            const panels = document.querySelectorAll('.glass-panel');
+            const mouseX = e.clientX;
+            const mouseY = e.clientY;
+
+            panels.forEach(panel => {
+                const rect = panel.getBoundingClientRect();
+                const centerX = rect.left + rect.width / 2;
+                const centerY = rect.top + rect.height / 2;
+                
+                const deltaX = (mouseX - centerX) / 50;
+                const deltaY = (mouseY - centerY) / 50;
+                
+                if (Math.abs(deltaX) < 15 && Math.abs(deltaY) < 15) {
+                    panel.style.transform = `perspective(1000px) rotateY(${deltaX}deg) rotateX(${-deltaY}deg)`;
+                }
+            });
+        });
+
+        document.addEventListener('mouseleave', () => {
+            document.querySelectorAll('.glass-panel').forEach(panel => {
+                panel.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+            });
+        });
+    </script>
+</body></html>

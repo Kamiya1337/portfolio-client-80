@@ -1,0 +1,92 @@
+{
+  ".codex/hooks.json": {
+    "mtime": 1783788144.8904963,
+    "ast_hash": "376ac8a7940675443cc9dd2d1b6b9f40",
+    "semantic_hash": "376ac8a7940675443cc9dd2d1b6b9f40"
+  },
+  "eslint.config.js": {
+    "mtime": 1783788144.9462807,
+    "ast_hash": "fa91453358b56681481f75f81d1bfccd",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1783788144.9562106,
+    "ast_hash": "30469d7777471ffe773881838696f6d8",
+    "semantic_hash": ""
+  },
+  "postcss.config.js": {
+    "mtime": 1783788144.9562106,
+    "ast_hash": "5b84f4567208c7c747079c0477373231",
+    "semantic_hash": ""
+  },
+  "src/App.jsx": {
+    "mtime": 1783789104.5887697,
+    "ast_hash": "049f84cc5e2e75bb3bbb1b900dcd872b",
+    "semantic_hash": ""
+  },
+  "src/components/AssignmentCard.jsx": {
+    "mtime": 1783789327.4029138,
+    "ast_hash": "72eced42dbbe1422929509bd3c0738f4",
+    "semantic_hash": ""
+  },
+  "src/components/AssignmentDetail.jsx": {
+    "mtime": 1783789389.9054503,
+    "ast_hash": "b8173ca6fc35a95e9689c6428b1128d8",
+    "semantic_hash": ""
+  },
+  "src/components/EvidenceTable.jsx": {
+    "mtime": 1783789449.2572682,
+    "ast_hash": "d7d9ff31bc69c1c9f67cbf80193af9cb",
+    "semantic_hash": ""
+  },
+  "src/components/Hero.jsx": {
+    "mtime": 1783790493.3785093,
+    "ast_hash": "96e0bcfbe6b334f1df3cae3c13290aea",
+    "semantic_hash": ""
+  },
+  "src/components/HomeTab.jsx": {
+    "mtime": 1783789248.3022444,
+    "ast_hash": "3764d9e7dc4cdb8df283c57631f64aa2",
+    "semantic_hash": ""
+  },
+  "src/components/ProjectsTab.jsx": {
+    "mtime": 1783789286.2023485,
+    "ast_hash": "2161abff2a8ccec19d3b4eff9c995ed2",
+    "semantic_hash": ""
+  },
+  "src/components/RubricTable.jsx": {
+    "mtime": 1783789502.382245,
+    "ast_hash": "bf91aaede6d4cc80342d5338d1a68379",
+    "semantic_hash": ""
+  },
+  "src/components/Sidebar.jsx": {
+    "mtime": 1783789143.3200247,
+    "ast_hash": "ce7de13b613819f172a6cbaf70e65631",
+    "semantic_hash": ""
+  },
+  "src/components/Summary.jsx": {
+    "mtime": 1783789555.4022267,
+    "ast_hash": "b9ec5d31023bb2f49a0589b529820487",
+    "semantic_hash": ""
+  },
+  "src/data/portfolioData.js": {
+    "mtime": 1783788145.1405494,
+    "ast_hash": "83290ad10e9d95c52c7e184561bbed2d",
+    "semantic_hash": ""
+  },
+  "src/main.jsx": {
+    "mtime": 1783788145.1415782,
+    "ast_hash": "45c1e9c3c636a05a9d36e2dc1fe59957",
+    "semantic_hash": ""
+  },
+  "tailwind.config.js": {
+    "mtime": 1783789008.7456548,
+    "ast_hash": "9493ebce8cbdfad2114504c72be25aa4",
+    "semantic_hash": ""
+  },
+  "vite.config.js": {
+    "mtime": 1783788145.1425457,
+    "ast_hash": "199e1221ae03d6974fdc8b5e23787b98",
+    "semantic_hash": ""
+  }
+}

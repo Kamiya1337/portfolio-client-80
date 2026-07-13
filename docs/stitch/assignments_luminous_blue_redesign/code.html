@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assignments - Digital Blue Redesign</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#40484c",
+                        "tertiary": "#934b00",
+                        "surface-bright": "#f7fafe",
+                        "on-background": "#181c1f",
+                        "inverse-surface": "#2d3134",
+                        "secondary": "#00677d",
+                        "tertiary-container": "#ffb074",
+                        "inverse-primary": "#93cfeb",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eef1f5",
+                        "surface-tint": "#24657e",
+                        "surface-container-high": "#e5e8ec",
+                        "on-primary-container": "#0a566e",
+                        "secondary-container": "#72ddfd",
+                        "primary-fixed": "#bde9ff",
+                        "primary": "#24657e",
+                        "on-secondary-container": "#006075",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e7",
+                        "on-primary-fixed-variant": "#004d64",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7fafe",
+                        "on-tertiary-fixed-variant": "#703800",
+                        "primary-container": "#8ecae6",
+                        "primary-fixed-dim": "#93cfeb",
+                        "surface-container": "#ebeef2",
+                        "surface-container-low": "#f1f4f8",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "surface-variant": "#e0e3e7",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "background": "#f7fafe",
+                        "surface-dim": "#d7dade",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004e5f",
+                        "on-surface": "#181c1f",
+                        "tertiary-fixed": "#ffdcc4",
+                        "outline": "#70787d",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c0c8cd",
+                        "on-primary-fixed": "#001f2a",
+                        "on-tertiary-container": "#7c3f00",
+                        "secondary-fixed-dim": "#69d4f4",
+                        "on-tertiary-fixed": "#301400",
+                        "secondary-fixed": "#b2ebff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-md": "48px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f7fafe;
+            background-image: 
+                radial-gradient(at 0% 0%, #e0f2fe 0px, transparent 50%),
+                radial-gradient(at 100% 0%, #f0f9ff 0px, transparent 50%),
+                radial-gradient(at 50% 100%, #dcfce7 0px, transparent 50%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 8px 32px 0 rgba(33, 158, 188, 0.05);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(36, 101, 126, 0.4);
+            background: rgba(255, 255, 255, 0.7);
+            box-shadow: 0 20px 40px rgba(33, 158, 188, 0.1);
+        }
+
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        .active-nav-indicator {
+            position: relative;
+        }
+        .active-nav-indicator::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #24657e;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 bg-surface/50 dark:bg-surface-dim/50 backdrop-blur-3xl border-b border-white/30 dark:border-white/10 shadow-sm shadow-secondary/10">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">
+            Digital Portfolio
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary transition-colors font-label-md text-label-md" href="#">Overview</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary transition-colors font-label-md text-label-md" href="#">Profile</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary transition-colors font-label-md text-label-md" href="#">Learning Map</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Assignments</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary transition-colors font-label-md text-label-md" href="#">Evidence</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary transition-colors font-label-md text-label-md" href="#">Reflection</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95">
+            Contact
+        </button>
+</header>
+<main class="pt-32 pb-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="mb-stack-lg relative">
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-3xl floating-element"></div>
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 rounded-full bg-primary-container/30 text-on-primary-container font-label-md text-label-md mb-6 border border-primary/10">
+                    Academic Portfolio
+                </span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 leading-[1.1]">
+                    Applied learning, documented with care.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    Sáu bài tập học phần được trình bày như một hồ sơ học thuật, giữ nguyên báo cáo, minh chứng và liên kết tài nguyên thực tế.
+                </p>
+</div>
+</section>
+<!-- Main Content Feature -->
+<section class="mb-stack-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Large Feature Image -->
+<div class="lg:col-span-8 group overflow-hidden rounded-3xl relative h-[400px] md:h-[500px]">
+<img alt="Dashboard preview" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuRXZxCl3KKyl0t2Eobgt9-6G9ylV2Khri2l05qqXVTejBemh-Whm1WStC0S3AWa_Fd3uavN7z4I3rPfAejFpcvMwxAoKMpZoXqpKnyk7MA2beO0E-VAFPIBDCSEwV96Es1P4YOZQaiESURzD2-8WSKK6eSFLH7R3JRNLQtb34lYnrtytngd1s4XAEkSbQPA9g0Gp1sKg98GoHYRFWLVWTUvR1SoM-QcZhQr_TOAEyb6d6VkX5eq_bDMuHIbAaw8jmTpKyyrog7pi-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<h2 class="font-headline-md text-headline-md text-white drop-shadow-md">Digital Learning Platform</h2>
+<p class="text-white/90 font-body-md text-body-md mt-2">Hệ thống quản lý nội dung và bài tập số hoá.</p>
+</div>
+</div>
+<!-- Chapter 1 Card -->
+<div class="lg:col-span-4 glass-card rounded-3xl p-8 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">folder_managed</span>
+</div>
+<span class="font-label-md text-label-md text-secondary mb-2 block">Chapter 01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Máy tính và quản lý tệp/thư mục</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">Thực hành tổ chức hệ thống lưu trữ khoa học, phân loại tệp tin và bảo mật dữ liệu cá nhân.</p>
+</div>
+<div class="mt-8 pt-6 border-t border-white/30 flex items-center justify-between">
+<span class="text-primary font-bold font-label-md text-label-md">Xem báo cáo</span>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Chapter 2 -->
+<div class="glass-card rounded-3xl p-10 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 shrink-0 bg-secondary/10 rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-size: 32px;">search_insights</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-secondary mb-2 block">Chapter 02</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Khai thác dữ liệu và đánh giá thông tin</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">Kỹ năng tìm kiếm chuyên sâu, xác thực nguồn tin và tổng hợp dữ liệu từ các kho lưu trữ trực tuyến uy tín.</p>
+<div class="flex gap-4">
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant text-label-md font-label-md">Research</div>
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant text-label-md font-label-md">Data Analysis</div>
+</div>
+</div>
+</div>
+<!-- Chapter 3 -->
+<div class="glass-card rounded-3xl p-10 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 shrink-0 bg-tertiary-container/20 rounded-full flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-size: 32px;">auto_awesome</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-tertiary mb-2 block">Chapter 03</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Viết prompt hiệu quả và sử dụng AI</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">Làm chủ nghệ thuật giao tiếp với trí tuệ nhân tạo, thiết lập cấu trúc câu lệnh tối ưu cho công việc chuyên môn.</p>
+<div class="flex gap-4">
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant text-label-md font-label-md">Generative AI</div>
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant text-label-md font-label-md">Prompt Engineering</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats / Quick Info -->
+<section class="mt-stack-lg glass-panel rounded-[2rem] p-12 flex flex-wrap justify-between items-center gap-8">
+<div class="text-center px-8">
+<div class="font-display-lg text-headline-lg text-primary">06</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mt-2">Assignments</div>
+</div>
+<div class="h-16 w-px bg-primary/10 hidden md:block"></div>
+<div class="text-center px-8">
+<div class="font-display-lg text-headline-lg text-primary">12</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mt-2">Resources</div>
+</div>
+<div class="h-16 w-px bg-primary/10 hidden md:block"></div>
+<div class="text-center px-8">
+<div class="font-display-lg text-headline-lg text-primary">100%</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mt-2">Completed</div>
+</div>
+<button class="bg-primary hover:bg-on-primary-container text-white px-10 py-4 rounded-2xl font-bold font-label-md text-label-md shadow-xl shadow-primary/20 transition-all ml-auto">
+                Download Archive .ZIP
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-low/80 dark:bg-surface-container-lowest/10 backdrop-blur-xl border-t border-white/20">
+<div class="flex flex-col gap-2">
+<div class="font-headline-sm text-headline-sm text-primary">Digital Creative</div>
+<p class="font-body-md text-body-md text-on-surface-variant/70">
+                © 2024 Digital Creative. All rights reserved. Portfolio available in English &amp; Tiếng Việt.
+            </p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Privacy</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Archive</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Social</a>
+</div>
+</footer>
+<script>
+        // Smooth scroll micro-interaction for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Simple Fade In on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.8s ease-out';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body></html>

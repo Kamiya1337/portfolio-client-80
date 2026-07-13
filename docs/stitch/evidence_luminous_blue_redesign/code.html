@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evidence - Digital Blue Redesign</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#40484c",
+                        "tertiary": "#934b00",
+                        "surface-bright": "#f7fafe",
+                        "on-background": "#181c1f",
+                        "inverse-surface": "#2d3134",
+                        "secondary": "#00677d",
+                        "tertiary-container": "#ffb074",
+                        "inverse-primary": "#93cfeb",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eef1f5",
+                        "surface-tint": "#24657e",
+                        "surface-container-high": "#e5e8ec",
+                        "on-primary-container": "#0a566e",
+                        "secondary-container": "#72ddfd",
+                        "primary-fixed": "#bde9ff",
+                        "primary": "#24657e",
+                        "on-secondary-container": "#006075",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e7",
+                        "on-primary-fixed-variant": "#004d64",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7fafe",
+                        "on-tertiary-fixed-variant": "#703800",
+                        "primary-container": "#8ecae6",
+                        "primary-fixed-dim": "#93cfeb",
+                        "surface-container": "#ebeef2",
+                        "surface-container-low": "#f1f4f8",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "surface-variant": "#e0e3e7",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "background": "#f7fafe",
+                        "surface-dim": "#d7dade",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004e5f",
+                        "on-surface": "#181c1f",
+                        "tertiary-fixed": "#ffdcc4",
+                        "outline": "#70787d",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c0c8cd",
+                        "on-primary-fixed": "#001f2a",
+                        "on-tertiary-container": "#7c3f00",
+                        "secondary-fixed-dim": "#69d4f4",
+                        "on-tertiary-fixed": "#301400",
+                        "secondary-fixed": "#b2ebff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-md": "48px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    vertical-align: middle
+    }
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(33, 158, 188, 0.05)
+    }
+.glass-card:hover {
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 12px 48px 0 rgba(33, 158, 188, 0.1)
+    }
+.Digital-bg {
+    background: radial-gradient(circle at 0% 0%, #bde9ff 0%, #f7fafe 50%, #eef1f5 100%)
+    }
+.active-tab {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2px
+    }
+.noise-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCVuVpwkdKu_8zkqvby0DfenakR7fuKr8L9T9sSFz-NCJYUEFuu2BIoDmVA5vcer1wRZ5npewHGjC7vq5AqXnvYT21PUIEBSGMpxQhdAzChBpVDo0k7LA_TTZPGzzm-0XoQErPbMkb3LSAdbZKkN0S4KWs9iA-juoeODBTDkFKsxLZmd6IlGx2jqzznuqZ7J_gLkL98mI5rOwZvZchmVrcYnm7YzNIImILfE-fRK6jC5DhfckkmiTD_thvDWg3SbVuBCeQzJI5mu4F4);
+    opacity: 0.05;
+    pointer-events: none
+    }</style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden Digital-bg min-h-screen">
+<div class="fixed inset-0 noise-texture z-0"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 bg-surface/50 dark:bg-surface-dim/50 backdrop-blur-3xl border-b border-white/30 dark:border-white/10 shadow-sm shadow-secondary/10">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Digital Portfolio</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-label-md text-label-md text-on-surface-variant/80 hover:text-primary transition-colors" href="#">Overview</a>
+<a class="font-label-md text-label-md text-on-surface-variant/80 hover:text-primary transition-colors" href="#">Profile</a>
+<a class="font-label-md text-label-md text-on-surface-variant/80 hover:text-primary transition-colors" href="#">Learning Map</a>
+<a class="font-label-md text-label-md text-on-surface-variant/80 hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Evidence</a>
+<a class="font-label-md text-label-md text-on-surface-variant/80 hover:text-primary transition-colors" href="#">Reflection</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:shadow-lg hover:shadow-primary/20 transition-all scale-95 active:scale-90 duration-200">Contact</button>
+</header>
+<main class="relative z-10 pt-32 px-margin-desktop max-w-container-max mx-auto pb-stack-lg">
+<!-- Hero Section -->
+<section class="mb-stack-lg">
+<div class="max-w-3xl">
+<span class="inline-block bg-primary-container/30 text-primary px-3 py-1 rounded-full font-label-md text-label-md mb-4">Academic Archive</span>
+<h1 class="font-display-lg text-display-lg text-on-background mb-6">A curated archive of academic milestones.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    Bảng tổng hợp giữ nguyên báo cáo, hình ảnh minh chứng, liên kết tài nguyên và trạng thái thực tế của từng bài tập.
+                </p>
+</div>
+</section>
+<!-- Feature Content Image (As specified) -->
+<div class="mb-stack-lg rounded-3xl overflow-hidden glass-card p-4">
+<img alt="Overview of assignment evidence and progress metrics" class="w-full h-auto rounded-2xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxiwIIPNz40VIyacCfxQcG3J-mK420A7e6qZUUh6si_a8sryyY0dvqidb2QRcWHZvfJtUVfwqZN1h93wBx_bfGSb_qQ191xQai5NvYhrQkwGMvtmIFgV-neESKL1KKNp6D9K5rsl3mcHhdFkixIMlP3aEy8cgps76Ud6GBdFs9hv1Smxlhjn_kh3f1OSqN3XC2G58dYqcW1Yxy3TzHLYRdFyBajzLTIJv6N-SrwZoPY6Fak8139exFPv5DLCaawOQJuwSBQPxqtTN9"/>
+</div>
+<!-- Evidence Grid/Table -->
+<div class="glass-card rounded-3xl overflow-hidden mb-stack-lg">
+<div class="p-8 border-b border-white/30 flex justify-between items-center bg-white/20">
+<h3 class="font-headline-sm text-headline-sm text-primary">Assignment Documentation</h3>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 font-label-md text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span> Filter
+                    </button>
+<button class="flex items-center gap-2 font-label-md text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">download</span> Export PDF
+                    </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-primary/5">
+<tr>
+<th class="px-8 py-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Assignment Title</th>
+<th class="px-8 py-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Category</th>
+<th class="px-8 py-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Status</th>
+<th class="px-8 py-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Timeline</th>
+<th class="px-8 py-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider text-right">Artifacts</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/20">
+<!-- Row 1 -->
+<tr class="hover:bg-white/30 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div>
+<p class="font-body-md text-on-surface font-semibold">Visual Identity System</p>
+<p class="text-[12px] text-on-surface-variant/70">Creative Arts - Year 2</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 font-body-md text-on-surface-variant">Graphic Design</td>
+<td class="px-8 py-6">
+<span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-[12px] font-bold">COMPLETED</span>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-body-md">Oct 12, 2023</td>
+<td class="px-8 py-6 text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 rounded-full hover:bg-primary/10 text-primary transition-all material-symbols-outlined" title="View PDF">description</button>
+<button class="p-2 rounded-full hover:bg-primary/10 text-primary transition-all material-symbols-outlined" title="External Link">link</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-white/30 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<p class="font-body-md text-on-surface font-semibold">Data Visualization Report</p>
+<p class="text-[12px] text-on-surface-variant/70">Information Systems - Year 3</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 font-body-md text-on-surface-variant">Analytics</td>
+<td class="px-8 py-6">
+<span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-[12px] font-bold">IN REVIEW</span>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-body-md">Jan 04, 2024</td>
+<td class="px-8 py-6 text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 rounded-full hover:bg-primary/10 text-primary transition-all material-symbols-outlined" title="View Source">code</button>
+<button class="p-2 rounded-full hover:bg-primary/10 text-primary transition-all material-symbols-outlined" title="External Link">link</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-white/30 transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<p class="font-body-md text-on-surface font-semibold">UX Case Study: Digital</p>
+<p class="text-[12px] text-on-surface-variant/70">Design Thinking - Year 3</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 font-body-md text-on-surface-variant">Product Design</td>
+<td class="px-8 py-6">
+<span class="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-[12px] font-bold">DRAFT</span>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-body-md">In Progress</td>
+<td class="px-8 py-6 text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 rounded-full hover:bg-primary/10 text-primary transition-all material-symbols-outlined" title="Edit Draft">edit</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Metric Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-64 border-t-4 border-primary">
+<div>
+<span class="material-symbols-outlined text-primary mb-4 text-4xl">task_alt</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">92% Mastery</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Average score across documented design competencies.</p>
+</div>
+<div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-64">
+<div>
+<span class="material-symbols-outlined text-secondary mb-4 text-4xl">inventory_2</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">24 Artifacts</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Verified pieces of evidence archived within this portfolio.</p>
+</div>
+<div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-64">
+<div>
+<span class="material-symbols-outlined text-tertiary mb-4 text-4xl">auto_awesome</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Digital Rating</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Achieved peak performance in creative application modules.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-low/80 dark:bg-surface-container-lowest/10 backdrop-blur-xl border-t border-white/20">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-sm text-headline-sm text-primary">Digital Creative</div>
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-center md:text-left">
+                © 2024 Digital Creative. All rights reserved. Portfolio available in English &amp; Tiếng Việt.
+            </p>
+</div>
+<div class="flex gap-gutter">
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Privacy</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Archive</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Social</a>
+</div>
+</footer>
+<script>
+        // Micro-interactions for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+                
+                // Subtle tilt effect
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 50;
+                const rotateY = (centerX - x) / 50;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.01)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)`;
+            });
+        });
+    </script>
+</body></html>

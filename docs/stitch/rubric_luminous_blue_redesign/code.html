@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rubric - Digital Blue Redesign</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#40484c",
+                        "tertiary": "#934b00",
+                        "surface-bright": "#f7fafe",
+                        "on-background": "#181c1f",
+                        "inverse-surface": "#2d3134",
+                        "secondary": "#00677d",
+                        "tertiary-container": "#ffb074",
+                        "inverse-primary": "#93cfeb",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eef1f5",
+                        "surface-tint": "#24657e",
+                        "surface-container-high": "#e5e8ec",
+                        "on-primary-container": "#0a566e",
+                        "secondary-container": "#72ddfd",
+                        "primary-fixed": "#bde9ff",
+                        "primary": "#24657e",
+                        "on-secondary-container": "#006075",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e7",
+                        "on-primary-fixed-variant": "#004d64",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7fafe",
+                        "on-tertiary-fixed-variant": "#703800",
+                        "primary-container": "#8ecae6",
+                        "primary-fixed-dim": "#93cfeb",
+                        "surface-container": "#ebeef2",
+                        "surface-container-low": "#f1f4f8",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "surface-variant": "#e0e3e7",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "background": "#f7fafe",
+                        "surface-dim": "#d7dade",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004e5f",
+                        "on-surface": "#181c1f",
+                        "tertiary-fixed": "#ffdcc4",
+                        "outline": "#70787d",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c0c8cd",
+                        "on-primary-fixed": "#001f2a",
+                        "on-tertiary-container": "#7c3f00",
+                        "secondary-fixed-dim": "#69d4f4",
+                        "on-tertiary-fixed": "#301400",
+                        "secondary-fixed": "#b2ebff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-md": "48px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(33, 158, 188, 0.08);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.7);
+            border-color: rgba(255, 255, 255, 0.8);
+            transform: translateY(-2px);
+        }
+
+        .Digital-bg {
+            background: linear-gradient(135deg, #f7fafe 0%, #eef1f5 50%, #b2ebff 100%);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.5;
+            animation: drift 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(100px, 50px) scale(1.2); }
+        }
+
+        /* Custom scrollbar for a premium look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(36, 101, 126, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container font-body-md">
+<!-- Digital Background Elements -->
+<div class="Digital-bg"></div>
+<div class="orb bg-primary-container w-[500px] h-[500px] top-[-100px] left-[-100px]"></div>
+<div class="orb bg-secondary-container w-[400px] h-[400px] bottom-[-50px] right-[-50px]" style="animation-delay: -5s;"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 bg-surface/50 dark:bg-surface-dim/50 backdrop-blur-3xl border-b border-white/30 shadow-sm shadow-secondary/10">
+<div class="flex items-center gap-4">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Digital Portfolio</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant transition-colors hover:text-primary" href="#">Overview</a>
+<a class="font-label-md text-label-md text-on-surface-variant transition-colors hover:text-primary" href="#">Profile</a>
+<a class="font-label-md text-label-md text-on-surface-variant transition-colors hover:text-primary" href="#">Learning Map</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Assignments</a>
+<a class="font-label-md text-label-md text-on-surface-variant transition-colors hover:text-primary" href="#">Evidence</a>
+<a class="font-label-md text-label-md text-on-surface-variant transition-colors hover:text-primary" href="#">Reflection</a>
+</div>
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95">Contact</button>
+</nav>
+<!-- Main Content -->
+<main class="pt-32 pb-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<header class="mb-stack-md">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<span class="inline-block px-3 py-1 rounded-full bg-primary-container/30 text-primary font-label-md text-label-md mb-4 border border-primary/10">Academic Excellence</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-on-surface mb-4">Assessment Matrix</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Tiêu chí và trạng thái được giữ nguyên từ dữ liệu Portfolio; điểm sẵn sàng được tính trực tiếp từ báo cáo và minh chứng hiện có.
+                    </p>
+</div>
+<!-- Hero Metric Display -->
+<div class="glass-panel p-8 rounded-[40px] flex flex-col items-center justify-center min-w-[240px] border-2 border-white/60">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="absolute inset-0 w-full h-full -rotate-90">
+<circle class="text-primary/10" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary stroke-round transition-all duration-1000" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-dasharray="364" stroke-dashoffset="0" stroke-width="8"></circle>
+</svg>
+<div class="text-center">
+<span class="block font-headline-md text-headline-md text-primary leading-none">100%</span>
+<span class="block font-label-md text-label-md text-on-surface-variant mt-1">Readiness</span>
+</div>
+</div>
+<p class="mt-4 font-label-md text-label-md text-primary font-bold">Current Metric</p>
+</div>
+</div>
+</header>
+<!-- Rubric Grid / Bento Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Category Header 1: Academic rigor -->
+<div class="md:col-span-12">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-[1px] flex-grow bg-primary/20"></div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Academic Framework</h3>
+<div class="h-[1px] flex-grow bg-primary/20"></div>
+</div>
+</div>
+<!-- Bento Card 1: Critical Thinking -->
+<div class="md:col-span-7 glass-card p-8 rounded-3xl group">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="material-symbols-outlined text-primary mb-2" style="font-size: 32px;">psychology</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Critical Analysis</h4>
+</div>
+<span class="px-4 py-1.5 rounded-full bg-secondary-container/20 text-secondary font-label-md text-label-md border border-secondary/10">Level 4: Exemplary</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                    Ability to evaluate evidence from multiple sources and construct complex arguments with nuanced understanding of biases and context.
+                </p>
+<div class="space-y-4">
+<div class="flex items-center justify-between text-label-md font-label-md text-on-surface-variant">
+<span>Consistency of Evidence</span>
+<span class="text-primary">100%</span>
+</div>
+<div class="h-2 w-full bg-white/50 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-full"></div>
+</div>
+</div>
+</div>
+<!-- Bento Card 2: Technical Proficiency -->
+<div class="md:col-span-5 glass-card p-8 rounded-3xl">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary mb-2" style="font-size: 32px;">terminal</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Execution</h4>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Code scalability and maintainability</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">UI/UX coherence and accessibility</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Real-time data synchronization</span>
+</li>
+</ul>
+</div>
+<!-- Visualization Section -->
+<div class="md:col-span-12 glass-panel p-8 rounded-[32px] mt-4">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex-1">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Evidence Reference</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            Visual documentation of technical milestones as extracted from the https://lh3.googleusercontent.com/aida-public/AB6AXuCGfa2-AY7_tOw17ldYiyiWd07oHX91ZnebOEPwY9AYpRVTsDOPhuylkjIINvQ085cUeCrBnm3KwCQjxvBTvYV_dZcezQGvLhqfroPMpwM5yx6WHW9EBGe_JFlC_sn9I4Kzc2gq-3E2g3u-JZ6NZj6tQ3ZBw_qpjcuYsVR3MET8a-9pjoEDq9WZjRIH6B2iMGEJoplnAq8jpGnN05WM69M3lKCDlLTdlTZhViuc4ilbRZHO7ypFIrJwSJTqfoAmAsBi32fjIswsqMUP portfolio report. All metrics are synced with current repository status.
+                        </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-white/30 rounded-2xl border border-white/50">
+<span class="block font-headline-sm text-headline-sm text-primary">12</span>
+<span class="block font-label-md text-label-md text-on-surface-variant">Verified Submissions</span>
+</div>
+<div class="p-4 bg-white/30 rounded-2xl border border-white/50">
+<span class="block font-headline-sm text-headline-sm text-primary">A+</span>
+<span class="block font-label-md text-label-md text-on-surface-variant">Avg Grade</span>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-3xl blur-xl group-hover:bg-primary/10 transition-colors"></div>
+<img class="relative z-10 w-full h-auto rounded-2xl border-4 border-white/80 shadow-2xl shadow-primary/10 transition-transform duration-500 group-hover:scale-[1.02]" data-alt="A professional dashboard screenshot showing a complex academic rubric table with pastel blue and white styling. The interface features clean typography, soft rounded corners, and subtle shadows. High-quality UI design with a focus on data clarity and premium aesthetic, reflecting a modern educational management system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEYBiPFyMJ0Z4fzmjRHA3BnIomVHpLFPNt6aAcSMi275QltmDdHsHYZtWMJ91hqe6KS05TgwD4KaJ5AgScNiwz1VeLfu2Jnz4ZsK8maFNuSxru116ZIEF_SDj20BX9xydrDhiUkxV9B6NeuN2b0itUVsaMMD-joG0deM060n21RVEbFrgbEpU0ZMz8ig_-oHoWGNKYtBErMTJnvVD442_Z5XCVPgvk6_Qxr_pPRWERcch57gS3TiQlDQRfvh9S2qBDyqidqPjZNhyD"/>
+</div>
+</div>
+</div>
+<!-- More Criteria -->
+<div class="md:col-span-4 glass-card p-6 rounded-3xl">
+<h5 class="font-headline-sm text-headline-sm text-on-surface mb-2">Reflection</h5>
+<p class="font-body-md text-body-md text-on-surface-variant">Depth of metacognitive awareness and future growth planning.</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest">Achieved</span>
+</div>
+</div>
+<div class="md:col-span-4 glass-card p-6 rounded-3xl">
+<h5 class="font-headline-sm text-headline-sm text-on-surface mb-2">Collaboration</h5>
+<p class="font-body-md text-body-md text-on-surface-variant">Effectiveness in peer-to-peer feedback cycles.</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest">Achieved</span>
+</div>
+</div>
+<div class="md:col-span-4 glass-card p-6 rounded-3xl">
+<h5 class="font-headline-sm text-headline-sm text-on-surface mb-2">Innovation</h5>
+<p class="font-body-md text-body-md text-on-surface-variant">Originality in solving unconventional architectural problems.</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest">Achieved</span>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<section class="mt-stack-lg text-center">
+<div class="glass-panel p-12 rounded-[48px] border-2 border-white/60 relative overflow-hidden">
+<!-- Abstract light effect -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 blur-[100px] rounded-full"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Ready for the Next Milestone?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-10">
+                    All criteria have been met with exceptional quality. You are cleared to proceed to the Advanced Portfolio Synthesis module.
+                </p>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="px-10 py-4 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:shadow-xl hover:shadow-primary/30 transition-all transform hover:-translate-y-1 active:scale-95">Download PDF Report</button>
+<button class="px-10 py-4 glass-card rounded-full font-label-md text-label-md text-primary hover:bg-white/60 transition-all transform hover:-translate-y-1 active:scale-95">View Learning Map</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-low/80 dark:bg-surface-container-lowest/10 backdrop-blur-xl border-t border-white/20">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-sm text-headline-sm text-primary">Digital Creative</span>
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-center md:text-left max-w-sm">
+                © 2024 Digital Creative. All rights reserved. Portfolio available in English &amp; Tiếng Việt.
+            </p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Privacy</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Archive</a>
+<a class="font-label-md text-label-md text-on-surface-variant/70 hover:text-primary transition-all underline decoration-primary/30" href="#">Social</a>
+</div>
+</footer>
+<!-- Interactive Layer -->
+<script>
+        // Simple scroll parallax for orbs
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const orbs = document.querySelectorAll('.orb');
+            orbs.forEach((orb, index) => {
+                const speed = 0.1 * (index + 1);
+                orb.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Hover intensity for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
